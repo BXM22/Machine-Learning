@@ -2,12 +2,11 @@ import cv2
 import torch
 import numpy as np
 import sys
-sys.path.insert(0, '/Users/brennenmeregillano/Desktop/Code/python/prokects/object_detection/yolov5')
-
+sys.path.append('/Users/brennenmeregillano/Desktop/Code/python/prokects/object_detection')
 from ultralytics import YOLO
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-model = YOLO('/Users/brennenmeregillano/Desktop/Code/python/prokects/object_detection/yolov8s.pt').to(device)
+model = YOLO('/Users/brennenmeregillano/Documents/GitHub/Machine-Learning/object-detection/yolov8s.pt').to(device)
 
 cap = cv2.VideoCapture(0)
 
